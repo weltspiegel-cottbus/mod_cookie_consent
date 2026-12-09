@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension type="module" client="site" method="upgrade">
     <name>MOD_COOKIE_CONSENT</name>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <creationDate>30.06.2026</creationDate>
     <author>Michael Buchholz</author>
     <authorEmail>mail@lean-stack.rocks</authorEmail>
@@ -100,4 +100,8 @@
             </fieldset>
         </fields>
     </config>
+
+    <updateservers>
+        <server type="extension" priority="1" name="Cookie Consent Module Updates">https://raw.githubusercontent.com/weltspiegel-cottbus/mod_cookie_consent/main/update-manifest.xml</server>
+    </updateservers>
 </extension>

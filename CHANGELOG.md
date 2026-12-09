@@ -1,6 +1,14 @@
 # Changelog
 
 
+## v1.0.1
+
+[compare changes](https://github.com/weltspiegel-cottbus/mod_cookie_consent/compare/v1.0.0...v1.0.1)
+
+### 🩹 Fixes
+
+- Register the update server in the extension manifest ([0994553](https://github.com/weltspiegel-cottbus/mod_cookie_consent/commit/0994553))
+
 ## v1.0.0
 
 [compare changes](https://github.com/weltspiegel-cottbus/mod_cookie_consent/compare/v0.1.5...v1.0.0)
